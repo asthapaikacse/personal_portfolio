@@ -1,0 +1,28 @@
+#projects .row{position:relative;transition:background .3s}
+#projects .row>div{transition:transform .35s}
+#projects .row:hover>div{transform:translateX(10px)}
+#projects .row:hover{background:radial-gradient(ellipse 260px 150px at var(--px) var(--py),#a690ff24,transparent)}
+#projectFocus{position:fixed;pointer-events:none;z-index:8;display:grid;place-items:center;width:78px;height:78px;top:0;left:0;background:#d4b8ff;color:#20152e;font:bold 13px monospace;border-radius:50%;box-shadow:0 0 32px #af81ff44;opacity:0;transition:opacity .16s}
+#projectFocus:before{content:'';position:absolute;inset:-7px;border:1px dashed #ebd9ff9c;border-radius:100%;animation:spin 12s linear infinite}
+#projectFocus.live{opacity:1}
+@media(pointer:fine) and (prefers-reduced-motion:no-preference){#projects .row{cursor:none}}
+.portal{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:clamp(380px,38vw,620px);border-radius:24px;overflow:hidden;border:1px solid #493656;background:#140f1f url(workshop.webp) center/cover}
+.portal:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(35deg,#090614 2%,#0b0713bc 22%,transparent 63%)}
+.portal>div{padding:4%}.portal h3{font:clamp(30px,3.4vw,56px) Georgia;letter-spacing:-.045em;margin:12px 0 24px}.studioIntro{display:flex;align-items:center;gap:24px;justify-content:space-between;margin:22px 0}.studioIntro p{max-width:690px;margin:0}#more{white-space:nowrap}
+dialog:has(#showroom){padding:0;width:min(96vw,1460px);max-width:none;max-height:96dvh;border-radius:22px}
+dialog:has(#showroom) #close{background:#100b19d9;border:1px solid #fff4;border-radius:50%;width:40px;height:40px;top:16px;right:16px}
+#showroom{height:min(91dvh,960px);position:relative;overflow:hidden;background:#100d1a;display:flex;flex-direction:column}
+#space{flex:1;position:relative;min-height:0;overflow:hidden;background:radial-gradient(#432e63,#100d1a);perspective:900px}
+#space canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+#space canvas:active{cursor:grabbing}
+#roomTop{position:absolute;top:0;left:0;right:0;padding:22px 70px 36px 24px;pointer-events:none;background:linear-gradient(#090712ee,transparent);z-index:1}
+#roomTop small{color:#ffcf95}#roomTop h3{font:clamp(24px,3vw,42px) Georgia;margin:7px 0}
+#originalArt{position:absolute;inset:0;background:#0b0914f5;display:grid;place-items:center;padding:104px 5% 42px}
+#originalArt img{height:100%;max-height:100%;position:absolute;top:0;left:0;object-fit:contain;padding:inherit}
+#roomHint{position:absolute;bottom:0;left:0;right:0;text-align:center;margin:0;padding:28px 12px 12px;background:linear-gradient(transparent,#0b0714df);font:13px monospace;color:#f1dcff;pointer-events:none}
+#roomBar{padding:15px;display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;background:#161121;border-top:1px solid #433354}
+#roomBar button,#roomBar select{border:1px solid #58416f;border-radius:22px;color:#f8efff;background:#211831;font-size:14px;height:40px;padding:0 16px;cursor:pointer}#roomBar button:hover{border-color:var(--c)}#roomBar #compare{background:#d9c1ff;color:#1c0e31;font-weight:bold}#roomBar select{max-width:200px}
+#stillRoom{position:absolute;inset:0;background:linear-gradient(#15102055,#141020b0),url(workshop.webp) center/cover;perspective:800px;display:grid;place-items:center}
+#stillRoom img{width:min(58%,500px);max-height:54%;border:8px solid #866d98;border-radius:12px;background:#eee;box-shadow:0 30px 70px #0a051a;animation:arrive .7s ease-out}
+@keyframes arrive{from{transform:translateZ(-800px) rotateY(-35deg)}}
+@media(max-width:760px){.studioIntro{display:block}.studioIntro p{font-size:15px;margin-bottom:14px}.portal>div{padding:24px}.portal small,#roomTop small{font-size:10px;line-height:1.5}.portal:before{background:linear-gradient(0deg,#0d0917,transparent)}#roomBar{gap:5px;padding:9px 5px}#roomBar button,#roomBar select{font-size:12px;height:35px;padding:0 9px}#roomBar select{max-width:150px}#roomHint{font-size:11px}#roomTop{padding-left:16px}#originalArt{padding:116px 8px 55px}}

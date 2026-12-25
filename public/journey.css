@@ -1,0 +1,44 @@
+#journey,#stack{scroll-margin-top:-48px;padding:66px 0 54px}
+.jHead,.jFilters,.jTags,.jTags a{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.jHead{justify-content:space-between;margin:16px 0 34px}.jHead h2{margin:0}
+.jFilters{gap:4px;padding:5px;border-radius:32px;border:1px solid #41334f;background:#151020}
+.jFilters button{color:#cabed8;padding:11px 18px;font:14px Arial;border-radius:24px}
+.jFilters button:hover{color:white;background:#2a2038}
+.jFilters button[aria-pressed=true]{background:#d1b6ff;color:#170d28}
+.jGrid{display:grid;grid-template-columns:27% 1fr;gap:4%;align-items:center;perspective:1500px}
+#trail{display:grid;padding-left:11px}
+#trail button{text-align:left;position:relative;padding:16px 0 16px 30px;display:grid;gap:5px}
+#trail button:before,#trail button:after{content:'';position:absolute;top:0;bottom:0;left:0;width:1px;background:#554263}
+#trail button:first-child:before{top:50%}#trail button:last-child:before{bottom:50%}
+#trail button:after{left:-5px;top:calc(50% - 6px);width:10px;height:10px;background:#1b1326;border:1px solid #806a98;border-radius:50%}
+#trail button[aria-pressed=true]:after{background:#e1baff;box-shadow:0 0 0 5px #41295d,0 0 21px #be7bff;border-color:white}
+#trail button span{font:12px monospace;color:#a99ab9}
+#trail button strong{font:22px Georgia;color:#ccc1d7}
+#trail button[aria-pressed=true] span{color:#f8c886}
+#trail button[aria-pressed=true] strong,#trail button:hover strong{color:white}
+#moment{background:radial-gradient(ellipse at 82% 48%,#39205355,transparent 57%),linear-gradient(125deg,#21182f,#100c1b);border:1px solid #483455;border-radius:24px;min-height:402px;display:flex;align-items:center;position:relative;transform-style:preserve-3d;transform:rotateX(var(--x,0deg)) rotateY(var(--y,0deg));transition:transform .3s ease-out;box-shadow:0 22px 44px #04010755}
+.jBody{width:61%;padding:36px 0 36px 6%;transform:translateZ(27px)}
+.jBody small{letter-spacing:1px;text-transform:uppercase;line-height:1.65}
+.jBody h3{font:clamp(28px,2.6vw,42px)/1.1 Georgia;letter-spacing:-.04em;margin-top:16px}
+.jBody p{font-size:16px;line-height:1.58;margin:14px 0 18px}.jBody strong,.jAction{font-size:15px;color:var(--c)}
+.jTags{gap:6px}.jTags a{border:1px solid #493758;gap:6px;padding:7px 10px;border-radius:9px;background:#1b142a;font-size:13px}.jAction{margin-top:18px}
+.jArt{position:absolute;right:0;width:39%;aspect-ratio:1;background:url(journey.webp) 0 0/200% 200%;mix-blend-mode:screen;mask-image:radial-gradient(ellipse,#000 59%,transparent 74%);animation:jHover 5s ease-in-out infinite;transform:translateZ(49px)}
+.art1{background-position:100% 0}.art2{background-position:0 100%}.art3{background-position:100% 100%}
+@keyframes jHover{50%{transform:translateZ(61px) translateY(-7px)}}
+.jJump{display:inline-block;margin-top:28px;font-size:15px;color:var(--c)}
+.toolIcon{background:var(--paint);width:17px;height:17px;mask:var(--mark) center/contain no-repeat;display:inline-block;margin:0;border-radius:0;box-shadow:none}
+.flipTip{margin:-12px 0 24px;font-size:15px}
+#toolCards{display:grid;grid-template-columns:repeat(7,1fr);gap:16px}
+#toolCards button{position:relative;min-height:184px;perspective:780px;outline-offset:4px;color:#faf6ff}
+.jSpin,.jFront,.jBack{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:15px;transform-style:preserve-3d}
+.jSpin{transform:rotateX(var(--x,0deg)) rotateY(var(--y,0deg)) rotateY(var(--flip,0deg));transition:transform .48s cubic-bezier(.2,.7,.26,1)}
+#toolCards [aria-pressed=true]{--flip:180deg}
+.jFront,.jBack{border-radius:18px;border:1px solid #41334f;background:radial-gradient(circle at 50% 36%,color-mix(in srgb,var(--glow) 12%,transparent),transparent 60%),#151121;backface-visibility:hidden;box-shadow:0 6px 0 #21182d,0 10px 16px #03020980}
+.jFront>.toolIcon{height:48px;width:48px;transform:translateZ(36px)}.jFront strong{transform:translateZ(18px);font-size:16px}.jFront span{position:absolute;top:10px;right:12px;color:#9788a7;font-size:16px}
+.jBack{transform:rotateY(180deg);text-align:left;align-items:flex-start;font-size:14px;line-height:1.38;padding:14px;gap:7px}.jBack strong{color:var(--glow)}
+#toolCards button:hover .jFront,.jBack{border-color:color-mix(in srgb,var(--glow) 60%,#21162c)}
+@media(max-width:1250px){#toolCards{grid-template-columns:repeat(5,1fr)}}
+@media(max-width:1020px){#toolCards{grid-template-columns:repeat(4,1fr)}.jBody{width:65%}.jArt{width:34%}.jGrid{grid-template-columns:24% 1fr}#links{gap:12px}}
+@media(max-width:850px){.jGrid{display:block}#trail{display:flex;overflow:auto;padding:0 0 10px;gap:8px;scrollbar-width:thin}#trail button{flex-shrink:0;padding:10px 13px;border:1px solid #453451;border-radius:12px}#trail button[aria-pressed=true]{background:#2e2044;border-color:#c09aea}#trail button strong{font:16px Arial}#trail button:before,#trail button:after{display:none}#moment{min-height:360px}.jHead{gap:20px;margin-bottom:20px}#toolCards{grid-template-columns:repeat(3,1fr)}.flipTip{margin-top:0}}
+@media(max-width:620px){.jFilters{max-width:100%;border-radius:18px;gap:0}.jFilters button{padding:10px 8px;font-size:12px}.jArt{position:relative;width:170px;margin:12px auto 0;transform:none;animation:none}#moment{display:block}.jBody{width:auto;transform:none;padding:0 20px 24px}.jBody small{font-size:10px}.jBody p{font-size:15px}.jBody h3{margin-top:10px}#toolCards{grid-template-columns:repeat(2,1fr);gap:16px 12px}#toolCards button{min-height:181px}.jBack{font-size:13px;padding:12px}.jFront>.toolIcon{width:44px;height:44px}#trail button span{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.jSpin,#moment{transition:none}}

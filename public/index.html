@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Astha Paika — Robotics & Software</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="dream.css"><link rel="stylesheet" href="journey.css"><link rel="stylesheet" href="studio.css"><link rel="stylesheet" href="catalog.css"></head>
+<body id="home">
+<header><nav><a class="logo" href="#home" aria-label="Astha Paika home">✦ <u>AP</u></a>
+<div id="links"><a href="#home" class="active">Home</a><a href="#work">Projects</a><a href="#research">Research</a><a href="#models">3D Studio</a><a href="#journey">Journey</a><a href="#stack">Tech stack</a><a href="#creative">Bookshelf</a></div>
+<button class="outline" id="launch"><code>❯_</code> Terminal <kbd>/</kbd></button><button id="menu" aria-label="Navigation menu">☰</button></nav></header>
+<main>
+<div class="grid"><canvas id="dust" aria-hidden="true"></canvas><section class="hero">
+<div class="intro"><small>✦ &nbsp; ROBOTICS &nbsp; / &nbsp; RESEARCH &nbsp; / &nbsp; DESIGN</small>
+<h1>Astha<br><span class="surname">Paika</span><sup>✦</sup></h1>
+<p>I build robots, train models and write novels. Welcome to my corner of the library.</p>
+<div class="actions"><button class="btn" id="enter"><svg width="21" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 2 10 5v10l-10 5-10-5V7ZM2 7l10 5 10-5M12 12v10"/></svg>Enter 3D library</button><button class="outline" data-game>▷ &nbsp; Play game</button></div></div>
+<div class="base"><a href="#work">↓ &nbsp; SCROLL TO EXPLORE</a><button id="connect">Let’s connect ↗</button></div>
+<button id="jarvis"><canvas width="180" height="180" id="robot"></canvas>Ask JARVIS <span>↗</span></button></section></div>
+<section id="term" hidden><div class="bar"><strong><b>❯_</b> Terminal</strong><small>astha@library</small><button id="dismiss" aria-label="Close terminal">×</button><button id="expand" aria-label="Expand terminal">⛶</button></div>
+<div class="console"><div id="history" role="log"></div><form id="command"><label for="input">guest@astha:~$</label><input id="input" placeholder="Type 'help' to get started..." autocomplete="off" autocapitalize="none" spellcheck="false"><button aria-label="Run command">↵</button></form></div>
+<div id="quick"></div></section>
+<section id="work" class="area"><small>01 / ENGINEERING</small><div class="featureHead"><h2>Selected projects<b>.</b></h2><button class="btn" id="browseWork">Project library ↗</button></div><div class="picks" role="group" aria-label="Featured projects"><button aria-pressed="true">LinkedIn highlights</button><button aria-pressed="false">AI &amp; ML picks</button></div><div id="projects"></div><div class="projectActions"><button class="outline" id="aiWork">Explore AI &amp; ML →</button><button id="routeLaunch" class="outline">Race A* vs Dijkstra ↗</button><a href="https://www.linkedin.com/in/astha-paika-6b925b22b/" rel="noopener" target="_blank">LinkedIn ↗</a></div></section>
+<section id="research" class="area"><small>02 / RESEARCH</small><h2>Inside my research<b>.</b></h2><a class="outline" href="https://www.researchgate.net/scientific-contributions/Astha-Paika-2371332936">ResearchGate ↗</a><p class="lead">I study how well a model holds up on data it hasn’t seen. For electricity demand, I compare forecasts with actual usage. For conversation graphs, I test whether a model can identify the starting post after some replies disappear. A model can look good on average and still miss the cases that matter.</p>
+<div class="row"><small>01 / ACCEPTED · COMSIA 2026</small><div><h3>A Comprehensive Review of Short-Term Energy Demand Forecasting</h3><p>I reviewed how researchers forecast near-term demand using methods including LSTM and XGBoost. I was especially interested in how combining methods changes the way a model handles patterns over time.</p></div></div>
+<div class="row"><small>02 / ACCEPTED</small><div><h3>A Hybrid VMD-XGBoost-LSTM Framework to Forecast Short Term Electricity Demand in India</h3><p>Our framework breaks a demand signal into simpler patterns with variational mode decomposition. It brings together tree-based learning and recurrent networks to forecast electricity use in India.</p></div></div></section>
+<section id="models" class="area"><small>03 / DESIGN</small><h2>My 3D studio<b>.</b></h2>
+<div class="portal"><div><small>15 EXHIBITS &nbsp; / &nbsp; ONSHAPE · BLENDER · RHINO</small>
+<h3>Step inside the workshop.</h3><button class="btn" id="enterStudio">Enter studio &nbsp; ↗</button></div></div>
+<div class="studioIntro"><p>Explore interactive 3D interpretations of my designs. Open any exhibit to see my original render.</p><button class="outline" id="more" aria-expanded="false" aria-controls="gallery">Browse all 15 ↓</button></div>
+<div id="gallery" hidden></div></section>
+<section id="journey" class="area">
+<small>04 / EXPERIENCE & EDUCATION</small>
+<div class="jHead"><h2>My journey<b>.</b></h2><div class="jFilters" id="paths" role="group" aria-label="Journey category"></div></div>
+<div class="jGrid"><div id="trail"></div><article id="moment" aria-live="polite"></article></div>
+<a class="jJump" href="#stack">Explore my tech stack ↓</a></section>
+<section id="stack" class="area"><small>05 / TOOLS & LANGUAGES</small>
+<div class="jHead"><h2>Tech stack<b>.</b></h2><div class="jFilters" id="toolFilters" role="group" aria-label="Filter tools"></div></div>
+<p class="flipTip">Select a card to see where I use it.</p>
+<div id="toolCards"></div></section>
+<section class="area" id="creative"><small>06 / HOBBIES</small><h2>My bookshelf<b>.</b></h2><p class="lead" id="reader">I’ve read three books. I keep coming back to the characters. I wrote one about what happens to a group of friends when growing up takes them in different directions.</p><div class="reading"><small>3 BOOKS READ</small><h3>I Cannot Say Goodbye to You</h3><h3>Twisted Love</h3><h3>The Store of a Young Girl</h3></div><div class="shelf" id="novel">
+<button class="artPage" aria-label="Enlarge the novel cover"><img src="sunday.webp" width="486" height="667" alt="Please Hold for Sunday by Astha Paika. A student walks down a sunlit corridor."></button>
+<div><small>NOVEL / AUTHOR</small><h3>Please Hold for Sunday</h3><p>A story of friendship, ambition and growing apart.</p><blockquote>“Some friendships begin the moment someone makes space for you at a table you thought was full.”</blockquote><button class="outline" id="read">Read the opening ↗</button></div></div>
+<div class="shelf" id="comic">
+<button class="artPage" aria-label="Enlarge the comic page"><img src="comic.webp" width="400" height="579" alt="Astha Paika’s hand-drawn courtroom comic with a Python gavel and a debate between characters."></button>
+<div><small>COMIC BOOK / ILLUSTRATOR</small><h3>Drawing the story</h3><p>In this hand-drawn scene, I put the debate over programming languages in a courtroom. Look closely at the judge’s gavel.</p><button class="outline" id="viewComic">View comic page ↗</button></div></div>
+<div class="row"><small>POETRY</small><div><h3>Writing in verse</h3><p>Sometimes I want a whole chapter. Other times I write poems to see how much of a feeling I can fit into a few lines.</p></div></div>
+<button data-game class="btn">Play Circuit Run →</button></section></main>
+<footer><img src="avatar.webp" alt="Illustrated avatar"><strong>Astha Paika</strong><a href="https://github.com/asthapaikacse">GitHub ↗</a><a class="in">LinkedIn ↗</a><a href="#home">Top ↑</a></footer>
+<dialog id="modal"><button id="close" aria-label="Close">×</button><div id="inside"></div></dialog>
+<script src="scene.js"></script><script src="routes.js"></script><script src="collection.js"></script><script src="app.js"></script><script src="lab.js"></script><script src="journey.js"></script><script src="three.min.js"></script><script src="studio.js"></script><script src="catalog.js"></script></body></html>
