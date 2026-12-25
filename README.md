@@ -20,3 +20,4 @@ Run `python -m http.server 8000 --directory public` from this folder and visit h
 
 Before public launch, review the contact email, academic details and standalone demos. Hosting here does not carry over ChatGPT sign-in protection.
 "# personal_portfolio" 
+"# personal_portfolio" 
